@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聖靈靈修 - 與主同行</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✝️ 聖靈靈修</h1>
+            <div class="verse">"聖靈所結的果子，就是仁愛、喜樂、和平..." - 加拉太書 5:22</div>
+        </div>
+
+        <div class="date-display" id="currentDate"></div>
+
+        <!-- 今日經文記錄 -->
+        <div class="section">
+            <h2><span class="section-icon">📖</span>今日經文</h2>
+            <input type="text" id="verseReference" placeholder="經文出處（例：約翰福音 3:16）" style="margin-bottom: 10px;">
+            <textarea id="verseContent" placeholder="請輸入今日感動你的經文內容..."></textarea>
+        </div>
+
+        <!-- 今日靈修記錄 -->
+        <div class="section">
+            <h2><span class="section-icon">🙏</span>今日靈修</h2>
+            <textarea id="devotionContent" placeholder="記錄今日的靈修感動、禱告心得、與神的對話..."></textarea>
+        </div>
+
+        <!-- 今日情緒記錄 -->
+        <div class="section">
+            <h2><span class="section-icon">❤️</span>今日情緒</h2>
+            <div class="emotion-grid">
+                <button class="emotion-btn" data-emotion="喜樂">😊 喜樂</button>
+                <button class="emotion-btn" data-emotion="平安">😌 平安</button>
+                <button class="emotion-btn" data-emotion="感恩">🙏 感恩</button>
+                <button class="emotion-btn" data-emotion="盼望">✨ 盼望</button>
+                <button class="emotion-btn" data-emotion="憂慮">😟 憂慮</button>
+                <button class="emotion-btn" data-emotion="疲累">😴 疲累</button>
+                <button class="emotion-btn" data-emotion="困惑">🤔 困惑</button>
+                <button class="emotion-btn" data-emotion="渴慕">🔥 渴慕</button>
+            </div>
+            <textarea id="emotionNote" placeholder="描述今日的心情和情緒狀態..."></textarea>
+        </div>
+
+        <button class="save-btn" onclick="saveDaily()">💾 保存今日記錄</button>
+        <div class="saved-message" id="savedMessage">✅ 今日記錄已保存！願神祝福你！</div>
+
+        <!-- 歷史記錄 -->
+        <div class="history">
+            <h3>📅 最近的靈修記錄</h3>
+            <div id="historyList">
+                <div class="history-item">
+                    <div class="history-date">開始你的靈修旅程</div>
+                    <div class="history-content">歡迎使用聖靈靈修網站，願主與你同行！</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
